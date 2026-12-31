@@ -56,10 +56,7 @@ h1 {
     font-weight: 800;
     line-height: 1.15;
     letter-spacing: -0.02em;
-    background: linear-gradient(90deg, var(--heading) 49%, var(--argus-red) 49%);
-    -webkit-background-clip: text;
-    background-clip: text;
-    color: transparent;
+    color: #ffffff;
 }
 
 .tagline {
@@ -194,3 +191,4 @@ summary::-webkit-details-marker { display: none; }
 /* Pahela page nu button */
 .button { display:inline-block; margin-top:32px; padding:16px 48px; text-decoration:none; background:var(--text); color:var(--bg); font-family:"IBM Plex Mono",monospace; font-weight:600; letter-spacing:2px; }
 .button + .links { margin-top: 20px; }
+
