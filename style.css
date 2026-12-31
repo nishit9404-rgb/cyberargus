@@ -4,8 +4,8 @@
     --bg: #050505;
     --text: #f4f3ef;
     --gray: #a9a8ad;
-    --heading: #85838a;
     --argus-red: #e0313f;
+    --argus-blue: #2f5bff;
     --red: #b8303c;
     --border: #2a2a2e;
     --gradient: linear-gradient(90deg, #ff5c7a, #c45cf0, #6f7cff);
@@ -56,7 +56,8 @@ h1 {
     font-weight: 800;
     line-height: 1.15;
     letter-spacing: -0.02em;
-    background: linear-gradient(90deg, var(--heading) 49%, var(--argus-red) 49%);
+    /* CYBER red, ARGUS blue */
+    background: linear-gradient(90deg, var(--argus-red) 49%, var(--argus-blue) 49%);
     -webkit-background-clip: text;
     background-clip: text;
     color: transparent;
