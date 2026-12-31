@@ -195,3 +195,37 @@ summary::-webkit-details-marker { display: none; }
 .button { display:inline-block; margin-top:32px; padding:16px 48px; text-decoration:none; background:var(--text); color:var(--bg); font-family:"IBM Plex Mono",monospace; font-weight:600; letter-spacing:2px; }
 .button + .links { margin-top: 20px; }
 
+/* Social Links button effect */
+.button {
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.button::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -75%;
+    width: 50%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.6), transparent);
+    transform: skewX(-20deg);
+    transition: left 0.5s;
+}
+
+.button:hover,
+.button:focus-visible {
+    background: linear-gradient(90deg, #ff5c7a, #c45cf0, #6f7cff) !important;
+    color: #ffffff !important;
+    transform: translateY(-4px);
+    box-shadow: 0 0 28px rgba(196, 92, 240, 0.7);
+}
+
+.button:hover::after {
+    left: 125%;
+}
+
+.button:active {
+    transform: scale(0.96);
+}
